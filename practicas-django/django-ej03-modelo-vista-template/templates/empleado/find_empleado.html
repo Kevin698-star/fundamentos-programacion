@@ -1,0 +1,9 @@
+<h1>Buscar empleados por palabra clave</h1>
+<form method="GET">{% csrf_token %}
+    <label>Nombre</label>
+    <input type="text" id="valNom" name="valNom" placeholder="Ingrese el Nombre">
+    <button type="submit">Buscar</button>
+</form>
+
+<h2>Lista de Resultados</h2>
+{{rtaEmpleados}}

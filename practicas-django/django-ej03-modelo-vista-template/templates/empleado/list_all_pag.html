@@ -1,0 +1,22 @@
+<h1>Lista de todos los empleados</h1>
+<ul>
+    {% for registro in object_list %}
+        <li>{{ registro }}</li>
+    {% empty %}
+        <li>No hay empleados.</li>
+    {% endfor %}
+</ul>
+
+<hr>
+
+<div>
+    {% if page_obj.has_previous %}
+        <a href="?page={{ page_obj.previous_page_number }}">Anterior</a>
+    {% endif %}
+
+    Página {{ page_obj.number }}
+
+    {% if page_obj.has_next %}
+        <a href="?page={{ page_obj.next_page_number }}">Siguiente</a>
+    {% endif %}
+</div>

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Eliminar Empleado</title>
+</head>
+<body>
+    <h2>¿Estás seguro que deseas eliminar al empleado "{{ object }}"?</h2>
+
+    <form method="post">
+        {% csrf_token %}
+        <button type="submit">Confirmar Eliminación</button>
+        <a href="DeleteEmpleado">Cancelar</a>
+    </form>
+</body>
+</html>

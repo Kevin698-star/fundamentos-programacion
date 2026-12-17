@@ -1,0 +1,21 @@
+<h1>Lista de Empleados</h1>
+<table border="1" cellpadding="5" cellspacing="0">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Nombre</th>
+      <th>Documento</th>
+      <th>Departamento</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for emp in empleados %}
+    <tr>
+      <td>{{ emp.id }}</td>
+      <td>{{ emp.nombreEmp }}</td>
+      <td>{{ emp.documentoEmp }}</td>
+      <td>{{ emp.DepartamentoEMP.nombreDep }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
